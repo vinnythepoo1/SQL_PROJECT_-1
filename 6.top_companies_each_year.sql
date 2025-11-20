@@ -30,7 +30,7 @@ WHERE ranking <= 5
 ORDER BY years DESC, ranking ASC; 
 
 /*
--- 1️⃣ Top 5 companies by layoffs for each year
+-- 1️. Top 5 companies by layoffs for each year
  • This query compares companies within each year to find which ones 
    had the highest number of layoffs.
  • The first CTE creates a table showing each company’s total layoffs 
